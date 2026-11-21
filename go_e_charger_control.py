@@ -461,7 +461,7 @@ def on_message(client, userdata, msg):
         if int(msg.payload) >= 0 and int(msg.payload) <= 99:
             logging.info("MQTT Change state {0}".format(msg.payload))
             golfonso.change_mode(int(msg.payload))
-    elif msg.topic == "pentling/ev_golf/max_charge_powe_set":
+    elif msg.topic == "pentling/ev_golf/max_charge_power_set":
         if int(msg.payload) >= 0 and int(msg.payload) <= 8000:
             logging.info("MQTT max charge power {0}".format(msg.payload))
             golfonso.max_charge_power = int(msg.payload)
